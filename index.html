@@ -81,7 +81,15 @@
     .qrs { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 22px; }
     .qrs figure { margin: 0; }
     .qrs img { width: min(168px, 42vw); height: auto; background: #fff; border: 1px solid var(--line); }
-    .qrs figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; }
+    .qrs figcaption, .cert figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; }
+    .cert { margin-top: 22px; }
+    .cert img {
+      display: block;
+      width: min(220px, 100%);
+      height: auto;
+      border: 1px solid var(--line);
+      background: #1a2744;
+    }
     .titles { margin: 12px 0 0; padding-left: 1.2em; }
     .titles li { margin: 0 0 6px; }
     .intro { margin: 10px 0 0; }
@@ -129,6 +137,10 @@
           <figcaption>视频号 · 我是焊枪</figcaption>
         </figure>
       </div>
+      <figure class="cert">
+        <img src="media/ccie.jpg" alt="韩强的 CCIE Routing and Switching 证书，编号 57955，2017 年 12 月 13 日" />
+        <figcaption>CCIE 编号 57955，2017-12-13。</figcaption>
+      </figure>
     </section>
 
     <section>
@@ -175,7 +187,6 @@
     <section>
       <h2>教育</h2>
       <article class="piece">
-        <p>南京航空航天大学，计算机科学与技术，工学学士。下图是学信网学位在线验证。</p>
         <figure class="degree">
           <img src="media/degree.png" alt="学信网学位在线验证：韩强，南京航空航天大学计算机科学与技术工学学士，2019年10月28日" />
         </figure>
