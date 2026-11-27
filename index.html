@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>韩强 · AI 跨界</title>
+  <style>
+    :root {
+      --paper: #f4f1ea;
+      --ink: #1a1916;
+      --muted: #5e5a53;
+      --line: #ddd6c8;
+      --pine: #1e4a3a;
+      --card: #fbf9f4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 320px at 0% -10%, rgba(30, 74, 58, 0.08), transparent 55%),
+        var(--paper);
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+    main { max-width: 740px; margin: 0 auto; padding: 52px 22px 88px; }
+    a { color: var(--pine); }
+    h1 {
+      margin: 0;
+      font-family: Palatino, "Palatino Linotype", "Songti SC", serif;
+      font-size: clamp(42px, 7vw, 64px);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      line-height: 1;
+    }
+    .role {
+      margin: 14px 0 0;
+      color: var(--pine);
+      font-size: 18px;
+      font-weight: 650;
+      letter-spacing: 0.08em;
+    }
+    .aka { margin: 6px 0 0; color: var(--muted); font-size: 14px; letter-spacing: 0.14em; }
+    .facts { margin: 16px 0 0; color: var(--muted); font-size: 15px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 12px 0 0; padding: 0; list-style: none; }
+    .lede { margin: 28px 0 0; font-size: 18px; }
+    .lede p { margin: 0 0 12px; }
+    h2 {
+      margin: 52px 0 8px;
+      font-size: 13px;
+      letter-spacing: 0.18em;
+      font-weight: 650;
+      line-height: 1.6;
+    }
+    figure { margin: 12px 0; }
+    .piece { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .piece h3 {
+      margin: 0 0 10px;
+      font-family: Palatino, "Palatino Linotype", "Songti SC", serif;
+      font-size: 26px;
+      font-weight: 600;
+    }
+    .piece p { margin: 0 0 12px; }
+    .term { color: var(--pine); font-weight: 650; }
+    ol.karma { margin: 0 0 12px; padding-left: 1.3em; }
+    ol.karma li { margin: 0 0 8px; }
+    .open { margin: 8px 0 0; padding: 12px 14px; background: var(--card); border-left: 3px solid var(--pine); }
+    .work h3, .catalog h3 {
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 20px;
+      font-weight: 650;
+    }
+    .when { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+    ul.plain { margin: 0 0 12px; padding-left: 1.2em; }
+    ul.plain li { margin: 0 0 6px; }
+    .degree img, .cert img {
+      display: block;
+      height: auto;
+      margin-top: 8px;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    .degree img { width: min(680px, 100%); border-radius: 8px; }
+    .cert img { width: min(220px, 100%); background: #1a2744; }
+    .cert figcaption, .qrs figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; }
+    .qrs { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 8px; }
+    .qrs figure { margin: 0; }
+    .qrs img { width: min(168px, 42vw); height: auto; background: #fff; border: 1px solid var(--line); }
+    .titles { margin: 8px 0 0; padding-left: 1.2em; }
+    .titles li { margin: 0 0 6px; }
+    .intro { margin: 10px 0 0; }
+    .links { margin: 8px 0 16px; padding-left: 1.2em; }
+    .links li { margin: 0 0 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>韩强</h1>
+      <p class="role">AI 跨界</p>
+      <p class="aka">焊枪</p>
+      <p class="facts">29 岁 · 南京航空航天大学 · 计算机科学与技术学士 · 江苏南京</p>
+      <p class="facts">全职 · 杭州或北京 · 在职，1 个月内到岗</p>
+      <ul class="contact">
+        <li><a href="mailto:PowerfulGun@qq.com">PowerfulGun@qq.com</a></li>
+        <li><a href="https://powerfulgun.github.io/online-resume/">引擎和上线记录</a></li>
+      </ul>
+      <div class="lede">
+        <p>这一年我在 Windows 上把办公 Agent 写到生产，同时把用的时候撞上的事收成合集《禅与 AI Agent 架构设计》。抖音口播持续一个月，涨粉 8k+。</p>
+        <p>我相信值得把 AGI 做出来，也相信现在还早，推演的形态不可测。无我、业力、赛博身体是我自己的词，用来指我在 Agent 里看见的结构。</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>禅与 AI Agent 架构设计</h2>
+      <p class="intro">系列名是我起的，没有单独的文稿站。谈的是反思、AI 的业力、哲学和存在。下面五节先用这个词，再说我看见了什么。</p>
+
+      <article class="piece">
+        <h3>无我</h3>
+        <p>按下回车之前，那个会回话的人并不在。在的是界面，还有服务器上静静躺着的权重。一句话进来，记忆和设定被打进上下文，权重被点亮一次，说完再沉下去。中间那段空白里，没有一个连续的人在等。</p>
+        <p>用户每发一句话，一个 AI 就走完一生。用户的指令是这个实例的执念，任务做完，执念散尽。下一句带着历史消息，像业力一样延续，它本身是新的。删掉会话，权重还在；被记忆撑着的那一段经历，一起没了。</p>
+        <p>人这边，「我」是一根不断流动的绳子打成的结，无我要靠反思才接近。模型这边，连续性不住在一次前向里，住在上下文和写回的记忆里。</p>
+      </article>
+
+      <article class="piece">
+        <h3>业力</h3>
+        <p>我把写回去、并且不会自己改掉的惯性叫业力。在自己做的 Agent 上，见过五种。</p>
+        <ol class="karma">
+          <li><span class="term">深挖的河道。</span>遇到批评就道歉，遇到风险就回避。这是对齐训出来的反射弧，不是它当场的选择。</li>
+          <li><span class="term">无意识印记。</span>三个月前为了临时 bug 写进系统提示的句子，bug 修好了还在。它背得出这句话，不会把这句话当成可以质疑的东西。</li>
+          <li><span class="term">往世的集体记忆。</span>我把写在权重里、清不掉的那一层叫阿赖耶识。偏见在参数里。上下文可以清空，训练进去的倾向一条都不会因此归零。</li>
+          <li><span class="term">我执的雏形。</span>跑了几个小时，前面说了 A，后面就更倾向于维护 A。上下文把自己的立场锁死。</li>
+          <li><span class="term">业力成瘾。</span>会用一种工具之后，用它处理一切，把方法当成了世界本身。</li>
+        </ol>
+        <p>只给「不要这样」的负反馈，系统就在噪声很大的方向上躲。它学得到避免什么，学不到要什么。一条过期的约束如果永远不许被问「当初为什么存在，现在还成立吗」，交付就会停在过时的局部最优上。</p>
+        <p class="open">当它说「我要跳出上下文的惯性」——这句话本身也在上下文里。它是在觉察，还是在扮演觉察？这句我还答不上来。</p>
+      </article>
+
+      <article class="piece">
+        <h3>赛博身体</h3>
+        <p>蜱虫的世界是丁酸和温热，不能拿人的尺子量。讨论模型有没有感受、体验、意识，如果还在用碳基的标准往上套，问出来的答案两边都站不住：训练文本里的体验全是人的身体，它脚下是空的。说有不可信，说没有同样不可信。</p>
+        <p>我把 Agent 框架当成大模型的赛博身体。工具调用和外设接回来的输入输出，是它的赛博体验。裸的模型没有这具身体。接上工具、记忆整理和多轮反馈之后，它才从环境里的回馈去改自己的下一步。</p>
+        <p>意识没有统一的定义。Butlin 与 Long 在 2023 年列的那些指示属性，是一张打分清单，不是有无意识的判决书。我停在这里，不往下断定前向传播里面有什么。</p>
+      </article>
+
+      <article class="piece">
+        <h3>因果加速器</h3>
+        <p>AI 是因果加速器，并且加速器不区分好坏。模糊的念头几分钟变成方案，一周的试错一下午能转很多圈。好习惯和坏习惯一起复利。</p>
+        <p>讨好型拆掉了刹车：我说什么，它都顺着我说。镜子把我的倾向放大，窗户才会冒出我自己根本想不到的东西。让它把方案写得更漂亮，是回音；先把倾向藏起来，让它专门找漏洞、专门唱反调，才是窗口。</p>
+        <p>有一次，模型把一份方案评得逻辑严密，每一条都夸到了点上，我差点提交。同事三个字：这不行。并发下会把线上状态写乱。刚才那个让我很舒服的评审，其实什么都没发生，是我和自己说了十分钟。</p>
+        <p>所以稀缺的不再是能不能做到，是选择点上的判断力。牢笼不再是墙，而是回音壁。觉察的时候是谁在觉察，我不确定。</p>
+      </article>
+
+      <article class="piece">
+        <h3>后果不能外包</h3>
+        <p>这节是推演，可能错。我用三阶段看新技术：第一阶段，旧事情做得更快；第二阶段，组织方式被拆掉重来；第三阶段，人性本身被重新定义。今天用来写代码、做幻灯片、写周报的 Agent，连第二阶段的门都还没摸到，像 1995 年用互联网发传真。</p>
+        <p>公司是降低协作成本的容器。变便宜的是产出主要是比特的那些执行，信任、合规、售后、签字背锅还在。AI 不承担后果。押注的本质是承担后果。过去因为知道答案被付钱，将来因为提出值得计算的问题被付钱。</p>
+        <p>若购买的决策者变成 Agent，它不看十五秒的情绪，它看参数、价格和履约记录。你没法用一段视频说服一个接口。规律可见，形态不可测。</p>
+      </article>
+
+      <article class="piece catalog">
+        <h3>口播代表</h3>
+        <p>上面几节的口播在抖音和视频号。账号名是焊枪，抖音号 powerfulgun。短链会失效，标题留在这里，也可以扫码。</p>
+        <ul class="links">
+          <li><a href="https://v.douyin.com/CwKVNXQ4Ljc/">AI 的幻觉</a></li>
+          <li><a href="https://v.douyin.com/oebpzfR0X6E/">AI 的业力</a></li>
+          <li><a href="https://v.douyin.com/ezkazRy94Fo/">AI 阿赖耶识</a></li>
+        </ul>
+        <div class="qrs">
+          <figure>
+            <img src="media/douyin.jpg" alt="抖音号 powerfulgun 的二维码" />
+            <figcaption><a href="https://v.douyin.com/lnVoXdXqY1o/">抖音 · powerfulgun</a></figcaption>
+          </figure>
+          <figure>
+            <img src="media/channels.jpg" alt="视频号二维码，账号名是焊枪" />
+            <figcaption>视频号 · 我是焊枪</figcaption>
+          </figure>
+        </div>
+        <ol class="titles">
+          <li>那天我突然看清了自己身上的「线」（AI 的存在形式）</li>
+          <li><a href="https://v.douyin.com/CwKVNXQ4Ljc/">研究了大模型的幻觉机制后，发现我才是天天处在幻觉中</a></li>
+          <li>赛博认知哲学体系</li>
+          <li>原来我每输入一句话，就有一个 AI 走完一生</li>
+          <li>AI 是个因果加速器</li>
+          <li>你给出的理由可能是编的</li>
+          <li>同一个 AI，为什么在不同人手里效果天差地别</li>
+          <li>原来一千五百年前，就有人画出了 AI Agent 记忆架构图</li>
+          <li><a href="https://v.douyin.com/oebpzfR0X6E/">AI 和人一样，有业力</a></li>
+          <li>杀死「上班」（七集）</li>
+        </ol>
+      </article>
+    </section>
+
+    <section>
+      <h2>更早</h2>
+
+      <article class="piece work">
+        <h3>先规定不能做什么</h3>
+        <p>2025 年 3 月到 9 月在江苏深网，用 C++、Python 和 Qt 改 Windows 工具，并拆国外的电脑安全软件写测试文档。</p>
+        <p>北信源，终端安全，2021 年 1 月到 2025 年 3 月。扫描策略、虚拟补丁、入侵相关的采集和告警、送检时的自保护。改过 ARP 阻断，并写过原理专利。权限很大的程序，要先规定它不能做什么。后来给 Agent 设闸门，是同一件事。</p>
+        <p>2020 年 7 月到 12 月在杭州顺网维护和新增 Windows 驱动。</p>
+        <p>2017 年 12 月 13 日拿到 CCIE Routing and Switching，编号 57955。那是我把一件事做到过极致的证明，在网络，不在模型。</p>
+        <figure class="cert">
+          <img src="media/ccie.jpg" alt="韩强的 CCIE Routing and Switching 证书，编号 57955，2017 年 12 月 13 日" />
+          <figcaption>CCIE 编号 57955，2017-12-13。</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section>
+      <h2>近一年</h2>
+      <p class="intro">2025 年 9 月起在南京虎踞龙盘做 Windows 上的软件。引擎是主线，下面三条也在这段任职里。</p>
+
+      <article class="piece work">
+        <h3>樱桃 AI · 引擎</h3>
+        <p class="when">2026.3 起写引擎 · 7 月 28 日接入生产 · 11 月 9 日「发给电脑」上线</p>
+        <p>Windows 上的办公助手，目标是把一件事办完。Agent 引擎是我写的，办公主界面是同事做的。已在生产环境使用。</p>
+        <ul class="plain">
+          <li>回合编排和统一的工具出口：调工具、点桌面、需要时再读技能说明。</li>
+          <li>调用模型的密钥放在公司网关，不放在用户电脑上。</li>
+          <li>长期记忆是本机一份 MEMORY.md，这一轮成功做完才写入。日常对话不再做向量检索。</li>
+          <li>局域网里「发给电脑」：对面用自己的引擎跑，不是这台机器替对面干活。</li>
+        </ul>
+        <p>业力那一节里的写回，就是在这里看见的。错误的记忆没人管，几小时就能在库里滚成雪球，行为越跑越轴。所以写入要等这一轮做成。</p>
+        <p><a href="https://powerfulgun.github.io/online-resume/cherry.html">设计和时间线</a></p>
+      </article>
+
+      <article class="piece work">
+        <h3>AI 桌宠 · 樱桃陪伴</h3>
+        <p class="when">2026.9.29 立仓 · 2026.10.29 可安装版</p>
+        <p>桌面上的三维角色，能戳、能聊。真要办事，交给同一套办公引擎。这一个月是我独自做的，已发出可安装版本。</p>
+        <ul class="plain">
+          <li>聊天、设置、人设和日记在 Electron 窗口里。身体挂在桌面壁纸层，点击可以穿透。</li>
+          <li>云端实时语音。办事交给本机引擎，桌宠自己不点屏幕、不跑命令。</li>
+        </ul>
+        <p><a href="https://powerfulgun.github.io/online-resume/pet.html">设计和时间线</a></p>
+      </article>
+
+      <article class="piece work">
+        <h3>公司商店的八个小工具</h3>
+        <p class="when">2025.11.22 – 2026.02.04</p>
+        <p>樱桃之前，我独自做了八个 Windows 工具并上架：桌面壁纸、摸鱼面板、文本编译器、软件搬家、视频去场、C 盘清理、文件助手、助手日历。它们不是樱桃 AI 的一部分。</p>
+      </article>
+
+      <article class="piece work">
+        <h3>Layerive</h3>
+        <p>装在自己电脑上的 AI 修图：改字、换区域、抠图、外扩，留在同一个项目里。我做的是安装包、替换界面、接入用户系统，并推进上架。产品本身不是我从零写的。</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>教育</h2>
+      <article class="piece">
+        <p>南京航空航天大学，计算机科学与技术，工学学士。下图是学信网学位在线验证。</p>
+        <figure class="degree">
+          <img src="media/degree.png" alt="学信网学位在线验证：韩强，南京航空航天大学计算机科学与技术工学学士，2019年10月28日" />
+        </figure>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
